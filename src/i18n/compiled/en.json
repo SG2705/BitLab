@@ -1,0 +1,1730 @@
+{
+  "+ObDCx": [
+    {
+      "type": 0,
+      "value": "Counter 4"
+    }
+  ],
+  "+U6ozc": [
+    {
+      "type": 0,
+      "value": "Type"
+    }
+  ],
+  "+VMoL/": [
+    {
+      "type": 0,
+      "value": "Outputs"
+    }
+  ],
+  "/Hbmdf": [
+    {
+      "type": 0,
+      "value": "Tri-State"
+    }
+  ],
+  "/Ry3cR": [
+    {
+      "type": 0,
+      "value": "Select Channel"
+    }
+  ],
+  "/UnJ3S": [
+    {
+      "type": 0,
+      "value": "Zoom out"
+    }
+  ],
+  "/VTiBR": [
+    {
+      "type": 0,
+      "value": "Encoder 4:2"
+    }
+  ],
+  "0F5oKT": [
+    {
+      "type": 0,
+      "value": "Bus OR 4"
+    }
+  ],
+  "0TVISU": [
+    {
+      "type": 0,
+      "value": "for the command palette"
+    }
+  ],
+  "0s79PB": [
+    {
+      "type": 0,
+      "value": "JK Flip-Flop"
+    }
+  ],
+  "0t4zU/": [
+    {
+      "type": 0,
+      "value": "XOR"
+    }
+  ],
+  "1Yb46k": [
+    {
+      "type": 0,
+      "value": "Bus In 16"
+    }
+  ],
+  "1iDGfg": [
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " components"
+    }
+  ],
+  "1k5b21": [
+    {
+      "type": 0,
+      "value": "Bus AND 16"
+    }
+  ],
+  "2BUZ/h": [
+    {
+      "type": 1,
+      "value": "gateLabel"
+    },
+    {
+      "type": 0,
+      "value": " : "
+    },
+    {
+      "type": 1,
+      "value": "gateState"
+    }
+  ],
+  "2I9fUV": [
+    {
+      "type": 0,
+      "value": "Comparator 4"
+    }
+  ],
+  "2uOC49": [
+    {
+      "type": 0,
+      "value": "Decoder 3:8"
+    }
+  ],
+  "2yUX2y": [
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " cells"
+    }
+  ],
+  "3zydi4": [
+    {
+      "type": 0,
+      "value": "Topo Ver."
+    }
+  ],
+  "45rhyt": [
+    {
+      "type": 0,
+      "value": "SR"
+    }
+  ],
+  "4TCm1M": [
+    {
+      "type": 1,
+      "value": "clockSpeed"
+    },
+    {
+      "type": 0,
+      "value": " Hz"
+    }
+  ],
+  "4fHiNl": [
+    {
+      "type": 0,
+      "value": "Duplicate"
+    }
+  ],
+  "4fnB4S": [
+    {
+      "type": 0,
+      "value": "Build Time"
+    }
+  ],
+  "5w6Utj": [
+    {
+      "type": 0,
+      "value": "Cell Size"
+    }
+  ],
+  "6IeE6J": [
+    {
+      "type": 0,
+      "value": "("
+    },
+    {
+      "type": 1,
+      "value": "s"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "6JZETj": [
+    {
+      "type": 0,
+      "value": "5V (VCC)"
+    }
+  ],
+  "6bW0uV": [
+    {
+      "type": 0,
+      "value": "⚠ Faulted Components"
+    }
+  ],
+  "753yX5": [
+    {
+      "type": 0,
+      "value": "Label"
+    }
+  ],
+  "7LHMo9": [
+    {
+      "type": 0,
+      "value": "Padding"
+    }
+  ],
+  "7OjQqz": [
+    {
+      "type": 0,
+      "value": "OR-16"
+    }
+  ],
+  "8IFOIz": [
+    {
+      "type": 0,
+      "value": "OR-4"
+    }
+  ],
+  "8MxVYV": [
+    {
+      "type": 0,
+      "value": "Avg Time"
+    }
+  ],
+  "8ZVfG8": [
+    {
+      "type": 0,
+      "value": "100%"
+    }
+  ],
+  "8ayZOL": [
+    {
+      "type": 0,
+      "value": "AND-8"
+    }
+  ],
+  "8vtLM0": [
+    {
+      "type": 0,
+      "value": "The page you're looking for doesn't exist or has been moved"
+    }
+  ],
+  "91pVwu": [
+    {
+      "type": 0,
+      "value": "Signal"
+    }
+  ],
+  "97i0f9": [
+    {
+      "type": 0,
+      "value": "HIGH (1)"
+    }
+  ],
+  "9j3hXO": [
+    {
+      "type": 0,
+      "value": "To"
+    }
+  ],
+  "9nolIL": [
+    {
+      "type": 0,
+      "value": "This page didn't load"
+    }
+  ],
+  "9rxlkO": [
+    {
+      "type": 1,
+      "value": "paddedCells"
+    },
+    {
+      "type": 0,
+      "value": " x ("
+    },
+    {
+      "type": 1,
+      "value": "paddedPercent"
+    },
+    {
+      "type": 0,
+      "value": "%)"
+    }
+  ],
+  "9t9RtV": [
+    {
+      "type": 1,
+      "value": "avgRoutingTimeMs"
+    },
+    {
+      "type": 0,
+      "value": "ms"
+    }
+  ],
+  "9u25Hp": [
+    {
+      "type": 0,
+      "value": "Bus AND 4"
+    }
+  ],
+  "AcAA5x": [
+    {
+      "type": 0,
+      "value": "Components"
+    }
+  ],
+  "BRqTi+": [
+    {
+      "type": 0,
+      "value": "Build a circuit, add Toggle/Button inputs and LED outputs, then click "
+    },
+    {
+      "type": 1,
+      "value": "save"
+    },
+    {
+      "type": 0,
+      "value": " to save it as a reusable gate — or "
+    },
+    {
+      "type": 1,
+      "value": "upload"
+    },
+    {
+      "type": 0,
+      "value": " to import a .json file."
+    }
+  ],
+  "CXzd0U": [
+    {
+      "type": 0,
+      "value": "— no channel —"
+    }
+  ],
+  "CxgWOn": [
+    {
+      "type": 0,
+      "value": "["
+    },
+    {
+      "type": 1,
+      "value": "time"
+    },
+    {
+      "type": 0,
+      "value": "]"
+    }
+  ],
+  "D7q1FU": [
+    {
+      "type": 0,
+      "value": "Obstacle Map"
+    }
+  ],
+  "DPeP5H": [
+    {
+      "type": 0,
+      "value": "D Latch"
+    }
+  ],
+  "DRXWXB": [
+    {
+      "type": 0,
+      "value": "404"
+    }
+  ],
+  "DVOUgX": [
+    {
+      "type": 0,
+      "value": "Bus Display"
+    }
+  ],
+  "DYWVqY": [
+    {
+      "type": 0,
+      "value": "Mux 4:1"
+    }
+  ],
+  "DgJW5Q": [
+    {
+      "type": 1,
+      "value": "buildTimeMs"
+    },
+    {
+      "type": 0,
+      "value": "ms"
+    }
+  ],
+  "DyaKi9": [
+    {
+      "type": 0,
+      "value": "Debus 8"
+    }
+  ],
+  "EiGY9t": [
+    {
+      "type": 0,
+      "value": "GND"
+    }
+  ],
+  "FH7+Uk": [
+    {
+      "type": 0,
+      "value": "Transform"
+    }
+  ],
+  "FJad6C": [
+    {
+      "type": 0,
+      "value": "Digit→Bin"
+    }
+  ],
+  "FMe4zn": [
+    {
+      "type": 0,
+      "value": "Bus NOT 16"
+    }
+  ],
+  "FR3H6g": [
+    {
+      "type": 0,
+      "value": "No commands found"
+    }
+  ],
+  "FazwRl": [
+    {
+      "type": 0,
+      "value": "Try again"
+    }
+  ],
+  "FtvuNH": [
+    {
+      "type": 0,
+      "value": "Hits / Misses"
+    }
+  ],
+  "FvwS8K": [
+    {
+      "type": 0,
+      "value": "Bus In 8"
+    }
+  ],
+  "G3+QfR": [
+    {
+      "type": 0,
+      "value": "Constant"
+    }
+  ],
+  "GXQJBb": [
+    {
+      "type": 1,
+      "value": "totalRoutingTimeMs"
+    },
+    {
+      "type": 0,
+      "value": "ms"
+    }
+  ],
+  "Gb5Mf2": [
+    {
+      "type": 0,
+      "value": "/"
+    },
+    {
+      "type": 1,
+      "value": "busWidth"
+    }
+  ],
+  "Gh9RbN": [
+    {
+      "type": 0,
+      "value": "Transceiver"
+    }
+  ],
+  "GildCq": [
+    {
+      "type": 0,
+      "value": "Ctrl AND 16"
+    }
+  ],
+  "GkBxYy": [
+    {
+      "type": 0,
+      "value": "Start designing"
+    }
+  ],
+  "GnlDF5": [
+    {
+      "type": 1,
+      "value": "stub"
+    },
+    {
+      "type": 0,
+      "value": " cells"
+    }
+  ],
+  "H1pTIh": [
+    {
+      "type": 0,
+      "value": "Custom color"
+    }
+  ],
+  "H3eDAS": [
+    {
+      "type": 0,
+      "value": "Statistics"
+    }
+  ],
+  "H63+mc": [
+    {
+      "type": 0,
+      "value": "Shift Reg 4"
+    }
+  ],
+  "HzfrYu": [
+    {
+      "type": 0,
+      "value": "Grid"
+    }
+  ],
+  "IIrG75": [
+    {
+      "type": 1,
+      "value": "blockedCells"
+    },
+    {
+      "type": 0,
+      "value": " x ("
+    },
+    {
+      "type": 1,
+      "value": "blockedPercent"
+    },
+    {
+      "type": 0,
+      "value": "%)"
+    }
+  ],
+  "INlWvJ": [
+    {
+      "type": 0,
+      "value": "OR"
+    }
+  ],
+  "IRAMdG": [
+    {
+      "type": 0,
+      "value": "Used as pin name when saved as a custom circuit"
+    }
+  ],
+  "IiT0j3": [
+    {
+      "type": 0,
+      "value": "t="
+    },
+    {
+      "type": 1,
+      "value": "tick"
+    }
+  ],
+  "JqiqNj": [
+    {
+      "type": 0,
+      "value": "Something went wrong"
+    }
+  ],
+  "K3r6DQ": [
+    {
+      "type": 0,
+      "value": "Delete"
+    }
+  ],
+  "KP63fg": [
+    {
+      "type": 0,
+      "value": "Button"
+    }
+  ],
+  "KWFusF": [
+    {
+      "type": 0,
+      "value": "Sequential"
+    }
+  ],
+  "KblJz3": [
+    {
+      "type": 0,
+      "value": "Pin to canvas"
+    }
+  ],
+  "KeO51o": [
+    {
+      "type": 0,
+      "value": "Channel"
+    }
+  ],
+  "KgwdBM": [
+    {
+      "type": 0,
+      "value": "Circuit Viewer: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "KiXNvz": [
+    {
+      "type": 0,
+      "value": "Run"
+    }
+  ],
+  "KslodS": [
+    {
+      "type": 0,
+      "value": "D"
+    }
+  ],
+  "LaoRGw": [
+    {
+      "type": 0,
+      "value": "Toggle"
+    }
+  ],
+  "LgbKvU": [
+    {
+      "type": 0,
+      "value": "Comment"
+    }
+  ],
+  "M+am2n": [
+    {
+      "type": 0,
+      "value": "Logic Gates"
+    }
+  ],
+  "MGhLtB": [
+    {
+      "type": 0,
+      "value": "Bus 8"
+    }
+  ],
+  "MXPwVk": [
+    {
+      "type": 0,
+      "value": "X"
+    }
+  ],
+  "Mg4f1K": [
+    {
+      "type": 0,
+      "value": "Bus Display 16"
+    }
+  ],
+  "MhbcVF": [
+    {
+      "type": 0,
+      "value": "Padded"
+    }
+  ],
+  "N2HbmZ": [
+    {
+      "type": 0,
+      "value": "Fit"
+    }
+  ],
+  "NUpvef": [
+    {
+      "type": 0,
+      "value": "NOT-2"
+    }
+  ],
+  "OdPyqE": [
+    {
+      "type": 0,
+      "value": "View internal circuit"
+    }
+  ],
+  "PJTLiq": [
+    {
+      "type": 0,
+      "value": "D Flip-Flop"
+    }
+  ],
+  "PqSVOB": [
+    {
+      "type": 0,
+      "value": "Config Ver."
+    }
+  ],
+  "QRccCM": [
+    {
+      "type": 0,
+      "value": "Page not found"
+    }
+  ],
+  "QbDcBb": [
+    {
+      "type": 0,
+      "value": "Bus"
+    }
+  ],
+  "Qsx/Dx": [
+    {
+      "type": 0,
+      "value": "Unpin from canvas"
+    }
+  ],
+  "Qu+roW": [
+    {
+      "type": 0,
+      "value": "7 Seg"
+    }
+  ],
+  "SL+c5a": [
+    {
+      "type": 0,
+      "value": "—"
+    }
+  ],
+  "SSHeHt": [
+    {
+      "type": 0,
+      "value": "Y"
+    }
+  ],
+  "SWMHO+": [
+    {
+      "type": 0,
+      "value": "Go home"
+    }
+  ],
+  "SbT8HW": [
+    {
+      "type": 0,
+      "value": "BitLab"
+    }
+  ],
+  "Sjo1P4": [
+    {
+      "type": 0,
+      "value": "Custom"
+    }
+  ],
+  "TAplo/": [
+    {
+      "type": 0,
+      "value": "Bus 16"
+    }
+  ],
+  "Tv1nZc": [
+    {
+      "type": 0,
+      "value": "Empty circuit"
+    }
+  ],
+  "UGU8kA": [
+    {
+      "type": 0,
+      "value": "AND"
+    }
+  ],
+  "UVS4sK": [
+    {
+      "type": 0,
+      "value": "Decoder 2:4"
+    }
+  ],
+  "UoljwI": [
+    {
+      "type": 0,
+      "value": "Rotate 90° CW"
+    }
+  ],
+  "Uwwnd+": [
+    {
+      "type": 1,
+      "value": "evalsPerDelta"
+    },
+    {
+      "type": 0,
+      "value": " delta cycles • "
+    },
+    {
+      "type": 1,
+      "value": "maxEvalsPerDelta"
+    },
+    {
+      "type": 0,
+      "value": " max evals/delta"
+    }
+  ],
+  "V+xjJQ": [
+    {
+      "type": 0,
+      "value": "LOW"
+    }
+  ],
+  "VAZneg": [
+    {
+      "type": 0,
+      "value": "Comparator"
+    }
+  ],
+  "VVkJRv": [
+    {
+      "type": 0,
+      "value": "Wire"
+    }
+  ],
+  "VlBIny": [
+    {
+      "type": 0,
+      "value": "No propagation data yet. Run the simulation or connect wires"
+    }
+  ],
+  "WLIag2": [
+    {
+      "type": 0,
+      "value": "Replace with"
+    }
+  ],
+  "WUXuuR": [
+    {
+      "type": 0,
+      "value": "Hit Rate"
+    }
+  ],
+  "X/SJAt": [
+    {
+      "type": 0,
+      "value": "Half Sub"
+    }
+  ],
+  "XH4UaQ": [
+    {
+      "type": 0,
+      "value": "Delta "
+    },
+    {
+      "type": 1,
+      "value": "index"
+    },
+    {
+      "type": 0,
+      "value": ": "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " evals"
+    }
+  ],
+  "Xco1sn": [
+    {
+      "type": 0,
+      "value": "Drag a component from the toolbox onto the canvas"
+    }
+  ],
+  "Xd735s": [
+    {
+      "type": 0,
+      "value": "Receiver"
+    }
+  ],
+  "Xkdnen": [
+    {
+      "type": 0,
+      "value": "An unexpected error occurred."
+    }
+  ],
+  "XqpRRy": [
+    {
+      "type": 0,
+      "value": "U-Reg 4"
+    }
+  ],
+  "XtlH6z": [
+    {
+      "type": 0,
+      "value": "AND-16"
+    }
+  ],
+  "Y8CDfa": [
+    {
+      "type": 1,
+      "value": "size"
+    },
+    {
+      "type": 0,
+      "value": "px"
+    }
+  ],
+  "a3I/Dc": [
+    {
+      "type": 0,
+      "value": "SR Latch"
+    }
+  ],
+  "aA2vDh": [
+    {
+      "type": 1,
+      "value": "hitRate"
+    },
+    {
+      "type": 0,
+      "value": "%"
+    }
+  ],
+  "aI80kg": [
+    {
+      "type": 0,
+      "value": "Properties"
+    }
+  ],
+  "aUbg5p": [
+    {
+      "type": 0,
+      "value": "Full Adder"
+    }
+  ],
+  "aVd0Px": [
+    {
+      "type": 0,
+      "value": "No broadcasters in circuit"
+    }
+  ],
+  "aXB7Wg": [
+    {
+      "type": 0,
+      "value": "Export JSON"
+    }
+  ],
+  "bI5iFx": [
+    {
+      "type": 0,
+      "value": "BitLab v"
+    },
+    {
+      "type": 1,
+      "value": "version"
+    },
+    {
+      "type": 0,
+      "value": " · Sagar Gupta"
+    }
+  ],
+  "bwdpnY": [
+    {
+      "type": 0,
+      "value": "Reroutes"
+    }
+  ],
+  "c0zYiQ": [
+    {
+      "type": 0,
+      "value": "Bus OR 8"
+    }
+  ],
+  "cpOWpz": [
+    {
+      "type": 0,
+      "value": "⌘K"
+    }
+  ],
+  "cwHYMN": [
+    {
+      "type": 0,
+      "value": "NOR"
+    }
+  ],
+  "d+zNU8": [
+    {
+      "type": 0,
+      "value": "Obstacles"
+    }
+  ],
+  "dM+p3/": [
+    {
+      "type": 0,
+      "value": "From"
+    }
+  ],
+  "df8eFS": [
+    {
+      "type": 0,
+      "value": "Stub length"
+    }
+  ],
+  "djNL6D": [
+    {
+      "type": 0,
+      "value": "Read-only"
+    }
+  ],
+  "e+L5nJ": [
+    {
+      "type": 0,
+      "value": "LOW (0)"
+    }
+  ],
+  "e7nK/h": [
+    {
+      "type": 0,
+      "value": "Mux 8:1"
+    }
+  ],
+  "eOJyfZ": [
+    {
+      "type": 0,
+      "value": "— None —"
+    }
+  ],
+  "eVwJCE": [
+    {
+      "type": 1,
+      "value": "count"
+    },
+    {
+      "type": 0,
+      "value": " wires"
+    }
+  ],
+  "fHOUf6": [
+    {
+      "type": 0,
+      "value": "16"
+    }
+  ],
+  "fqn+07": [
+    {
+      "type": 0,
+      "value": "Bus In 4"
+    }
+  ],
+  "g8kf2o": [
+    {
+      "type": 0,
+      "value": "Bus 4"
+    }
+  ],
+  "gW8Bt7": [
+    {
+      "type": 0,
+      "value": "Rerouting..."
+    }
+  ],
+  "gbNumd": [
+    {
+      "type": 0,
+      "value": "✓"
+    }
+  ],
+  "ge+rKb": [
+    {
+      "type": 0,
+      "value": "Evaluations per Delta Cycle"
+    }
+  ],
+  "gjQsdg": [
+    {
+      "type": 1,
+      "value": "fromLabel"
+    },
+    {
+      "type": 0,
+      "value": " ["
+    },
+    {
+      "type": 1,
+      "value": "fromPinLabel"
+    },
+    {
+      "type": 0,
+      "value": "]"
+    }
+  ],
+  "gkDS3C": [
+    {
+      "type": 0,
+      "value": "Cache Size"
+    }
+  ],
+  "h9w0Wr": [
+    {
+      "type": 1,
+      "value": "cols"
+    },
+    {
+      "type": 0,
+      "value": " x "
+    },
+    {
+      "type": 1,
+      "value": "rows"
+    }
+  ],
+  "hgpzgN": [
+    {
+      "type": 0,
+      "value": "Unique name. Receivers subscribe to this channel"
+    }
+  ],
+  "hh0xW7": [
+    {
+      "type": 0,
+      "value": "Channel Name"
+    }
+  ],
+  "hxKJOS": [
+    {
+      "type": 0,
+      "value": "T Flip-Flop"
+    }
+  ],
+  "iiWNbN": [
+    {
+      "type": 0,
+      "value": "Live Outputs"
+    }
+  ],
+  "j7tPqv": [
+    {
+      "type": 0,
+      "value": "NOT-8"
+    }
+  ],
+  "jE808X": [
+    {
+      "type": 0,
+      "value": "Utility"
+    }
+  ],
+  "jOgiMP": [
+    {
+      "type": 0,
+      "value": "NOT"
+    }
+  ],
+  "jm/spn": [
+    {
+      "type": 0,
+      "value": "Reset"
+    }
+  ],
+  "k46aB2": [
+    {
+      "type": 0,
+      "value": "UNKNOWN (X)"
+    }
+  ],
+  "k5fiSA": [
+    {
+      "type": 0,
+      "value": "Buffer"
+    }
+  ],
+  "kCQ84U": [
+    {
+      "type": 0,
+      "value": "Circuit: "
+    },
+    {
+      "type": 1,
+      "value": "name"
+    }
+  ],
+  "kR4Dpg": [
+    {
+      "type": 1,
+      "value": "num"
+    }
+  ],
+  "kRdz1D": [
+    {
+      "type": 0,
+      "value": "Type a command..."
+    }
+  ],
+  "kgLyso": [
+    {
+      "type": 0,
+      "value": "Total Time"
+    }
+  ],
+  "kjUTRa": [
+    {
+      "type": 0,
+      "value": "OR-3"
+    }
+  ],
+  "ku+mDU": [
+    {
+      "type": 0,
+      "value": "State"
+    }
+  ],
+  "kxSfEi": [
+    {
+      "type": 0,
+      "value": "Routing"
+    }
+  ],
+  "l10dAY": [
+    {
+      "type": 0,
+      "value": "No entries"
+    }
+  ],
+  "lKPym8": [
+    {
+      "type": 0,
+      "value": "Select a broadcaster to receive its signal"
+    }
+  ],
+  "lLzTuh": [
+    {
+      "type": 0,
+      "value": "0-F"
+    }
+  ],
+  "lS7pBq": [
+    {
+      "type": 0,
+      "value": "Circuit Explorer"
+    }
+  ],
+  "m0Naku": [
+    {
+      "type": 0,
+      "value": "Half Adder"
+    }
+  ],
+  "m6pj/i": [
+    {
+      "type": 0,
+      "value": "Bus AND 8"
+    }
+  ],
+  "m9VoMp": [
+    {
+      "type": 0,
+      "value": "Something went wrong on our end. You can try refreshing or head back home."
+    }
+  ],
+  "mYWIlF": [
+    {
+      "type": 1,
+      "value": "cacheHits"
+    },
+    {
+      "type": 0,
+      "value": " / "
+    },
+    {
+      "type": 1,
+      "value": "cacheMisses"
+    }
+  ],
+  "n+hlL2": [
+    {
+      "type": 0,
+      "value": "Register 4"
+    }
+  ],
+  "nDyaq/": [
+    {
+      "type": 0,
+      "value": "Running"
+    }
+  ],
+  "nbKKlV": [
+    {
+      "type": 0,
+      "value": "NOT-4"
+    }
+  ],
+  "o8W9TU": [
+    {
+      "type": 0,
+      "value": "Debus 16"
+    }
+  ],
+  "oNcdXR": [
+    {
+      "type": 0,
+      "value": "Full Sub"
+    }
+  ],
+  "oX0iuy": [
+    {
+      "type": 0,
+      "value": "Demux 1:2"
+    }
+  ],
+  "ocyr/d": [
+    {
+      "type": 0,
+      "value": "NAND"
+    }
+  ],
+  "oyHYtA": [
+    {
+      "type": 0,
+      "value": "4"
+    }
+  ],
+  "p+mBVZ": [
+    {
+      "type": 0,
+      "value": "Tick "
+    },
+    {
+      "type": 1,
+      "value": "count"
+    }
+  ],
+  "p7+Jxw": [
+    {
+      "type": 0,
+      "value": "Tick"
+    }
+  ],
+  "p782Q2": [
+    {
+      "type": 0,
+      "value": "Bus NOT 8"
+    }
+  ],
+  "pEFFMn": [
+    {
+      "type": 1,
+      "value": "x"
+    },
+    {
+      "type": 0,
+      "value": ", "
+    },
+    {
+      "type": 1,
+      "value": "y"
+    }
+  ],
+  "pTk7NT": [
+    {
+      "type": 0,
+      "value": "JK"
+    }
+  ],
+  "qBo9Vt": [
+    {
+      "type": 0,
+      "value": "// comment"
+    }
+  ],
+  "qCyPKf": [
+    {
+      "type": 0,
+      "value": "Clock"
+    }
+  ],
+  "qEOrHH": [
+    {
+      "type": 0,
+      "value": "Arithmetic"
+    }
+  ],
+  "qNPjsN": [
+    {
+      "type": 0,
+      "value": "Hi-Z (Z)"
+    }
+  ],
+  "qUJTsT": [
+    {
+      "type": 0,
+      "value": "Blocked"
+    }
+  ],
+  "qnonu0": [
+    {
+      "type": 1,
+      "value": "percentage"
+    },
+    {
+      "type": 0,
+      "value": "%"
+    }
+  ],
+  "rOIb4Q": [
+    {
+      "type": 0,
+      "value": "📡"
+    }
+  ],
+  "rS8jJE": [
+    {
+      "type": 0,
+      "value": "XNOR"
+    }
+  ],
+  "rWbVdz": [
+    {
+      "type": 0,
+      "value": "OR-8"
+    }
+  ],
+  "rbrahO": [
+    {
+      "type": 0,
+      "value": "Close"
+    }
+  ],
+  "rvUikf": [
+    {
+      "type": 0,
+      "value": "Bus NOT 4"
+    }
+  ],
+  "sCV/Bb": [
+    {
+      "type": 0,
+      "value": "U-Reg 8"
+    }
+  ],
+  "sK+e77": [
+    {
+      "type": 0,
+      "value": "Debus 4"
+    }
+  ],
+  "sNY4nx": [
+    {
+      "type": 0,
+      "value": "Idle"
+    }
+  ],
+  "sNne9T": [
+    {
+      "type": 0,
+      "value": "Ctrl AND 8"
+    }
+  ],
+  "sOyh5x": [
+    {
+      "type": 0,
+      "value": "Bit"
+    }
+  ],
+  "sPjOJQ": [
+    {
+      "type": 0,
+      "value": "LED"
+    }
+  ],
+  "sWf4Ru": [
+    {
+      "type": 0,
+      "value": "Available Channels"
+    }
+  ],
+  "sdyNn3": [
+    {
+      "type": 0,
+      "value": "Same I/O signature ("
+    },
+    {
+      "type": 1,
+      "value": "sig"
+    },
+    {
+      "type": 0,
+      "value": ")"
+    }
+  ],
+  "sjlqAC": [
+    {
+      "type": 0,
+      "value": "T"
+    }
+  ],
+  "sqjS0A": [
+    {
+      "type": 1,
+      "value": "cat"
+    },
+    {
+      "type": 0,
+      "value": " · "
+    },
+    {
+      "type": 1,
+      "value": "length"
+    }
+  ],
+  "ss8U3M": [
+    {
+      "type": 0,
+      "value": "Bus OR 16"
+    }
+  ],
+  "t5v6IX": [
+    {
+      "type": 0,
+      "value": "5 V"
+    }
+  ],
+  "tFFMkF": [
+    {
+      "type": 0,
+      "value": "Pause"
+    }
+  ],
+  "tSOV46": [
+    {
+      "type": 0,
+      "value": "Digital Logic Simulator Canvas"
+    }
+  ],
+  "tWxqSS": [
+    {
+      "type": 0,
+      "value": "No compatible gates available"
+    }
+  ],
+  "tf1lIh": [
+    {
+      "type": 0,
+      "value": "Free"
+    }
+  ],
+  "uEqOPm": [
+    {
+      "type": 0,
+      "value": "Mux 2:1"
+    }
+  ],
+  "uPTSs/": [
+    {
+      "type": 0,
+      "value": "AND-3"
+    }
+  ],
+  "uRp42B": [
+    {
+      "type": 0,
+      "value": "AND-4"
+    }
+  ],
+  "uTM3YG": [
+    {
+      "type": 0,
+      "value": "UNKNOWN"
+    }
+  ],
+  "uVR4dd": [
+    {
+      "type": 0,
+      "value": "Bus Display 8"
+    }
+  ],
+  "uizmax": [
+    {
+      "type": 0,
+      "value": "Press"
+    }
+  ],
+  "v0J1vP": [
+    {
+      "type": 0,
+      "value": "Tri-State (inv)"
+    }
+  ],
+  "v7eElJ": [
+    {
+      "type": 0,
+      "value": "Broadcaster"
+    }
+  ],
+  "vCO4sB": [
+    {
+      "type": 0,
+      "value": "8"
+    }
+  ],
+  "vSpLrC": [
+    {
+      "type": 1,
+      "value": "toLabel"
+    },
+    {
+      "type": 0,
+      "value": " ["
+    },
+    {
+      "type": 1,
+      "value": "toPinLabel"
+    },
+    {
+      "type": 0,
+      "value": "]"
+    }
+  ],
+  "wC1xUk": [
+    {
+      "type": 1,
+      "value": "deg"
+    },
+    {
+      "type": 0,
+      "value": "°"
+    }
+  ],
+  "wGeGIk": [
+    {
+      "type": 0,
+      "value": "Live Inputs"
+    }
+  ],
+  "wS/QCK": [
+    {
+      "type": 0,
+      "value": "Inputs"
+    }
+  ],
+  "wgnt2g": [
+    {
+      "type": 0,
+      "value": "Palette"
+    }
+  ],
+  "wyLK6M": [
+    {
+      "type": 0,
+      "value": "HIGH IMPEDENCE"
+    }
+  ],
+  "xXqJUI": [
+    {
+      "type": 0,
+      "value": "Probe"
+    }
+  ],
+  "xbi38c": [
+    {
+      "type": 0,
+      "value": "Zoom in"
+    }
+  ],
+  "xissZQ": [
+    {
+      "type": 0,
+      "value": "Remove this custom circuit"
+    }
+  ],
+  "xqZM36": [
+    {
+      "type": 0,
+      "value": "— no signal —"
+    }
+  ],
+  "xsfBZ4": [
+    {
+      "type": 0,
+      "value": "HIGH"
+    }
+  ],
+  "xu5aZu": [
+    {
+      "type": 0,
+      "value": "Splitter"
+    }
+  ],
+  "xxiUbv": [
+    {
+      "type": 0,
+      "value": "⚠ Oscillation Detected"
+    }
+  ],
+  "yjnzeu": [
+    {
+      "type": 1,
+      "value": "resolvedLabel"
+    },
+    {
+      "type": 0,
+      "value": " · "
+    },
+    {
+      "type": 1,
+      "value": "ipc"
+    },
+    {
+      "type": 0,
+      "value": "→"
+    },
+    {
+      "type": 1,
+      "value": "opc"
+    }
+  ],
+  "zBHN4g": [
+    {
+      "type": 0,
+      "value": "Components involved: "
+    },
+    {
+      "type": 1,
+      "value": "comps"
+    }
+  ],
+  "zFBwag": [
+    {
+      "type": 0,
+      "value": "Turn Penalty"
+    }
+  ],
+  "zsr0Bz": [
+    {
+      "type": 0,
+      "value": "EN"
+    }
+  ],
+  "zzmvcO": [
+    {
+      "type": 0,
+      "value": "Ctrl AND 4"
+    }
+  ]
+}
